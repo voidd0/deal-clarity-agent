@@ -1,0 +1,71 @@
+{
+  "contract_type": "Employment Agreement",
+  "parties": [
+    {"role": "Employer", "name": "NovaTech Inc."},
+    {"role": "Employee", "name": "Jordan Smith"}
+  ],
+  "plain_summary": "NovaTech hires Jordan as Senior Software Engineer at $120K/year. The company can change Jordan's duties at any time. NovaTech owns all IP Jordan creates — even personal projects if related to the business. A 24-month global non-compete applies after leaving. Either party can terminate with zero notice.",
+  "overall_risk": "high",
+  "one_liner": "Do not sign without negotiating: the IP clause steals your personal projects, the non-compete is global and overbroad, and zero-notice termination with no severance leaves you unprotected.",
+  "obligations": [
+    {
+      "party": "NovaTech Inc.",
+      "obligation": "Pay Jordan $120,000 annually, bi-weekly",
+      "evidence": "Annual salary of $120,000, payable bi-weekly.",
+      "severity": "routine"
+    },
+    {
+      "party": "Jordan Smith",
+      "obligation": "Assign ALL inventions and works to NovaTech — including work done outside hours if related to company business",
+      "evidence": "All inventions, software, and works created by Employee during employment or using Company resources shall be the sole property of Company, including any work created outside working hours if related to Company's current or reasonably anticipated business.",
+      "severity": "critical"
+    },
+    {
+      "party": "Jordan Smith",
+      "obligation": "Accept that duties can be changed unilaterally by NovaTech at any time",
+      "evidence": "Duties may be changed at Company's sole discretion.",
+      "severity": "important"
+    }
+  ],
+  "risks": [
+    {
+      "title": "Overbroad IP Assignment — Personal Projects at Risk",
+      "description": "The IP clause covers work done OUTSIDE working hours if it relates to the company's 'current OR REASONABLY ANTICIPATED business.' This could give NovaTech ownership over your personal side projects. In California, Labor Code §2870 limits employer IP claims — but only if the work truly doesn't use company resources or relate to their business.",
+      "evidence": "including any work created outside working hours if related to Company's current or reasonably anticipated business.",
+      "severity": "high"
+    },
+    {
+      "title": "Global 24-Month Non-Compete",
+      "description": "A 24-month worldwide non-compete is almost certainly unenforceable in California (Cal. Bus. & Prof. Code §16600) but could still be used to intimidate or cause legal fees. Other states may enforce it. Push to remove or limit to 6 months in specific geographies.",
+      "evidence": "For 24 months following termination, Employee shall not work for any company that competes with Company's current or future products in any market globally.",
+      "severity": "high"
+    },
+    {
+      "title": "Zero Notice At-Will Termination",
+      "description": "Either party can terminate with 0 days notice. While at-will is standard in the US, zero notice means no severance runway. Best practice: negotiate 2–4 weeks notice or a severance clause.",
+      "evidence": "Employment is at-will and may be terminated by either party at any time with 0 days notice.",
+      "severity": "medium"
+    },
+    {
+      "title": "No Equity or Bonus Terms",
+      "description": "For a Senior Software Engineer role, no equity mention is unusual — and its absence locks you out of any future upside. If equity was discussed verbally, it is not enforceable without a written clause.",
+      "evidence": "implied — no explicit clause found",
+      "severity": "medium"
+    }
+  ],
+  "missing_elements": [
+    {
+      "element": "Severance clause",
+      "why_it_matters": "Zero-notice termination with no severance is one-sided. A standard clause would provide 2–4 weeks of severance per year of service."
+    },
+    {
+      "element": "Dispute resolution / arbitration clause",
+      "why_it_matters": "No clause specifying how disputes are resolved. Without this, disputes default to court litigation which is expensive for both sides."
+    },
+    {
+      "element": "Equity / stock option grant",
+      "why_it_matters": "Any equity discussed verbally must be written here to be binding. Absence of equity terms means you have zero legal claim to any equity even if promised."
+    }
+  ],
+  "raw": {}
+}

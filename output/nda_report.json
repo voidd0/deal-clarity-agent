@@ -1,0 +1,53 @@
+{
+  "contract_type": "Mutual NDA",
+  "parties": [
+    {"role": "Party A", "name": "Acme Corp"},
+    {"role": "Party B", "name": "Brightworks LLC"}
+  ],
+  "plain_summary": "Both companies agree to keep each other's business information confidential while evaluating a potential collaboration. The agreement lasts 2 years, but the non-disclosure duty survives indefinitely. Standard exceptions apply (public info, independently developed info, legally required disclosures).",
+  "overall_risk": "medium",
+  "one_liner": "Solid mutual NDA with one red flag: the indefinite survival clause means confidentiality obligations never expire even after the 2-year term ends.",
+  "obligations": [
+    {
+      "party": "Both Parties",
+      "obligation": "Keep all shared confidential information strictly secret and never disclose to third parties without written consent",
+      "evidence": "Each party agrees to hold in strict confidence and not disclose to any third party any Confidential Information without prior written consent.",
+      "severity": "critical"
+    },
+    {
+      "party": "Both Parties",
+      "obligation": "Use confidential information only for evaluating the potential business collaboration, not for any other purpose",
+      "evidence": "solely for the purpose of evaluating a potential business collaboration",
+      "severity": "important"
+    }
+  ],
+  "risks": [
+    {
+      "title": "Indefinite Confidentiality Obligation",
+      "description": "The non-disclosure obligation survives the 2-year term indefinitely. If you later want to discuss what you learned, you could theoretically be in breach forever. Standard best practice is a fixed survival period (3–5 years).",
+      "evidence": "This obligation survives termination of this Agreement indefinitely.",
+      "severity": "medium"
+    },
+    {
+      "title": "Vague 'Business Collaboration' Scope",
+      "description": "The permitted purpose is defined as 'evaluating a potential business collaboration' — no specific project or timeline is specified. This could be interpreted broadly, making it hard to know exactly what disclosures are covered.",
+      "evidence": "solely for the purpose of evaluating a potential business collaboration",
+      "severity": "low"
+    }
+  ],
+  "missing_elements": [
+    {
+      "element": "Explicit definition of Confidential Information",
+      "why_it_matters": "The agreement uses the term 'Confidential Information' without defining what qualifies. A definition (e.g., marked 'CONFIDENTIAL', or all non-public business info) prevents future disputes about what was covered."
+    },
+    {
+      "element": "Return or destruction of materials clause",
+      "why_it_matters": "No obligation to return or destroy confidential materials on termination. Best practice is to require certified destruction or return within 30 days of termination."
+    },
+    {
+      "element": "Remedies / injunctive relief clause",
+      "why_it_matters": "No clause stating that monetary damages alone are insufficient and that breach entitles the other party to seek injunctive relief. This is standard in NDAs and strengthens enforceability."
+    }
+  ],
+  "raw": {}
+}
